@@ -41,3 +41,31 @@ function revealLink(buttonId, wrapId, href, label, className) {
     wrap.appendChild(link);
   });
 }
+
+// Öffnet ein Formular (z. B. die Warteliste) in einem Popup. Das iframe wird erst
+// beim ersten Klick erzeugt, damit vorher keine Verbindung zum Anbieter entsteht.
+// Ohne JavaScript öffnet der Link das Formular wie gewohnt in einem neuen Tab.
+function initFormDialog(dialogId, src, title) {
+  var dialog = document.getElementById(dialogId);
+  if (!dialog || typeof dialog.showModal !== "function") return;
+  var frameWrap = dialog.querySelector(".form-dialog-frame");
+  var triggers = document.querySelectorAll('[data-dialog="' + dialogId + '"]');
+  Array.prototype.forEach.call(triggers, function (trigger) {
+    trigger.addEventListener("click", function (event) {
+      event.preventDefault();
+      if (!frameWrap.querySelector("iframe")) {
+        var iframe = document.createElement("iframe");
+        iframe.src = src;
+        iframe.title = title;
+        frameWrap.appendChild(iframe);
+      }
+      dialog.showModal();
+    });
+  });
+  // Schließen per ×-Button oder Klick auf den abgedunkelten Hintergrund (Esc geht automatisch)
+  dialog.addEventListener("click", function (event) {
+    if (event.target === dialog || event.target.closest(".form-dialog-close")) {
+      dialog.close();
+    }
+  });
+}

@@ -17,7 +17,7 @@
 <meta name="twitter:title" content="Faszienmanöver-Workshop in Mannheim · Sa 05.12.2026 · neuverbinden">
 <meta name="twitter:description" content="Ein Samstagvormittag mit Faszienmanövern: erst selbst spüren, dann lernen, es weiterzugeben. Sa 05.12.2026, 11–13 Uhr, Tullastraße 14, Mannheim.">
 <meta name="twitter:image" content="https://www.neuverbinden.de/images/workshop-box-bild.jpg">
-<link rel="stylesheet" href="../assets/css/style.css?v=28">
+<link rel="stylesheet" href="../assets/css/style.css?v=29">
 </head>
 <body>
 
@@ -43,7 +43,7 @@
       <p class="sub" style="margin-bottom:0.3rem;"><strong>Samstag, 05.12.2026 · 11–13 Uhr · Tullastraße 14, Mannheim</strong> (Raum nicht barrierefrei) · <strong style="color:var(--ochre);">Ausgebucht</strong></p>
       <p class="sub">Allein 49 € · Bring a Friend 79 € für zwei</p>
       <div class="cta-row">
-        <a class="btn" href="https://eu.forms.app/form/6b0eb75ee9a7f66b0b382379" target="_blank" rel="noopener">Auf die Warteliste</a>
+        <a class="btn" href="https://eu.forms.app/form/6b0eb75ee9a7f66b0b382379" target="_blank" rel="noopener" data-dialog="warteliste-dialog">Auf die Warteliste</a>
       </div>
       <p style="margin-top:1.2rem;">Noch Plätze frei: <a class="link-cta" href="../workshop-januar/index.html">So 24.01.2027 mit drei Coaches →</a></p>
     </div>
@@ -143,7 +143,7 @@
     <p style="font-size:0.85rem;color:var(--forest-soft);margin-top:1rem;">Keine Umsatzsteuer gemäß § 19 UStG.</p>
     <p style="margin-top:1.2rem;"><strong>Bring a Friend:</strong> Bring jemanden mit, dem du etwas Gutes tun willst. Im Bezahlvorgang wählst du „Bring a Friend". Du kannst auch allein kommen – für die Partnermanöver finden wir Partner vor Ort.</p>
     <div style="text-align:center;margin-top:1.6rem;">
-      <a class="btn" href="https://eu.forms.app/form/6b0eb75ee9a7f66b0b382379" target="_blank" rel="noopener">Auf die Warteliste</a>
+      <a class="btn" href="https://eu.forms.app/form/6b0eb75ee9a7f66b0b382379" target="_blank" rel="noopener" data-dialog="warteliste-dialog">Auf die Warteliste</a>
     </div>
   </div>
 </section>
@@ -185,7 +185,7 @@
   <div class="container">
     <img src="../images/HG-FascialManeuversCertifiedCoach.png" alt="Human Garage Fascial Maneuvers Certified Coach" style="height:64px;width:auto;margin-bottom:1.6rem;">
     <div>
-      <a class="btn" href="https://eu.forms.app/form/6b0eb75ee9a7f66b0b382379" target="_blank" rel="noopener">Auf die Warteliste</a>
+      <a class="btn" href="https://eu.forms.app/form/6b0eb75ee9a7f66b0b382379" target="_blank" rel="noopener" data-dialog="warteliste-dialog">Auf die Warteliste</a>
     </div>
   </div>
 </section>
@@ -204,6 +204,20 @@
     <span>Maximilian Wettschereck · Mannheim</span>
   </div>
 </footer>
+
+<dialog class="form-dialog" id="warteliste-dialog" aria-labelledby="warteliste-titel">
+  <div class="form-dialog-inner">
+    <button type="button" class="form-dialog-close" aria-label="Schließen">×</button>
+    <h2 id="warteliste-titel">Warteliste für Sa 05.12.</h2>
+    <p>Der Workshop am 05.12. ist ausgebucht. Wenn ein Platz frei wird, melde ich mich zuerst bei den Menschen auf der Warteliste. Trag dich ein, das ist unverbindlich.</p>
+    <div class="form-dialog-frame"></div>
+  </div>
+</dialog>
+
+<script src="../assets/js/embeds.js?v=3"></script>
+<script>
+  initFormDialog('warteliste-dialog', 'https://eu.forms.app/form/6b0eb75ee9a7f66b0b382379', 'Warteliste Workshop 05.12.');
+</script>
 
 </body>
 </html>
