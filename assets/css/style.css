@@ -1042,6 +1042,21 @@ ul.clean li::before {
   }
 }
 
+/* Nebeneinander: Text- und Bandzeile über beide Karten teilen (Subgrid),
+   damit die grünen Bänder auf gleicher Höhe beginnen */
+@media (min-width: 861px) {
+  .kurse-grid .promo-card {
+    display: grid;
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+
+  .kurse-grid .promo-card-band {
+    align-content: center;
+  }
+}
+
 /* Promo card (Kurse): Text + grünes Band, für Workshop- und Kurs-Box */
 .promo-card {
   display: flex;
