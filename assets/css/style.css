@@ -329,6 +329,7 @@ nav.main-nav a[aria-current="page"] {
   box-shadow: var(--shadow-sm);
   object-fit: cover;
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
 }
 
@@ -811,13 +812,37 @@ ul.clean li::before {
   width: 100%;
 }
 
+/* Text links, kleines Hochformat-Bild (4:5) rechts, z. B. Workshop-Januar */
+.zigzag.zigzag-klein {
+  grid-template-columns: minmax(0, 1fr) 360px;
+}
+
+.zigzag-bild {
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 @media (max-width: 860px) {
   .zigzag {
     grid-template-columns: 1fr;
   }
 
+  .zigzag.zigzag-klein {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
   .zigzag.reverse .zigzag-media {
     order: 0;
+  }
+
+  .nur-desktop {
+    display: none;
   }
 }
 
